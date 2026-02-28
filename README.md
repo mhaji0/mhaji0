@@ -1,7 +1,7 @@
 # Mohammad Haji
 
 ## About Me
-Senior Operations Research Systems Analyst specializing in modeling, simulation, and data-driven problem-solving. With a foundation in Systems Engineering and a Master's in Operations Research, I focus on transforming complex challenges into actionable insights.
+Operations Research Systems Analyst specializing in modeling, simulation, and data-driven problem-solving. With a foundation in Systems Engineering and a Master's in Operations Research, I focus on transforming complex challenges into actionable insights.
 
 I lead comprehensive modeling and simulation efforts to solve critical challenges by developing physics-based stochastic models and agent-based simulations that evaluate dynamic environments and emergent behaviors. By utilizing optimization methods, data engineering, and trade space exploration, I help inform project strategies and key investment decisions. Ultimately, my focus is on bridging operational and technical gaps to deliver actionable, data-driven insights to senior leadership.
 
